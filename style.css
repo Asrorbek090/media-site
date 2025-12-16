@@ -1,0 +1,136 @@
+.first-index {
+  background-color: rgb(23, 27, 64);
+  color: white;
+  font-family: sans-serif;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 25px;
+  cursor: pointer;
+}
+ul {
+  display: flex;
+  gap: 40px;
+  font-size: 18px;
+  list-style: none;
+
+}
+li {
+  cursor: pointer;
+}
+li a {
+  text-decoration: none;
+  color: #fff;
+
+}
+li a:hover {
+  text-decoration: underline;
+}
+.box {
+  width: 250px;
+  height: 250px;
+  background-color: rgb(40, 47, 108);
+}
+.flex-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 150px;
+}
+.box {
+  text-align: center;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+.box h3 {
+  font-size: 25px;
+  font-weight: 700;
+}
+.box p {
+  color: #bbbbbb;
+}
+.box button {
+  padding: 10px 50px;
+  margin-top: 25px;
+  background: none;
+  border: 2px solid white;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+}
+.box:hover {
+  box-shadow: 22px 23px 13px -4px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* index2.html Start */
+.second-index {
+    background-color: rgb(66, 22, 22);
+    color: white;
+    font-family: sans-serif;
+}
+.user {
+  width: 400px;
+  margin: 150px auto 0px;
+}
+label {
+  padding-bottom: 5px;
+  font-size: 18px;
+}
+.user input {
+  width: 100%;
+  height: 30px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  border: none;
+}
+.user button {
+  padding: 10px 50px;
+  background: none;
+  color: #fff;
+  margin: 0 auto;
+  display: block;
+  border: 2px solid #fff;
+  border-radius: 10px;
+}
+.bars {
+  display: none;
+}
+@media (max-width: 1024px){
+  nav   {
+    justify-content: space-around;
+  }
+}
+@media (max-width: 780px) {
+  .flex-box {
+    flex-wrap: wrap;
+    margin-top: 100px;
+  }
+  .box {
+    margin-top: 50px;
+  }
+  .logo {
+    font-size: 20px;
+  }
+}
+@media (max-width: 460px) {
+  .flex-box {
+    margin-top: 50px;
+  }
+  ul {
+    display: none;
+  }
+  .bars {
+    display: block;
+  }
+}
